@@ -2,29 +2,29 @@
 
 [프로젝트 바로 보기](#프로젝트) · [활동](#학력과-활동) · [슬라이드 PDF](portfolio-slides.pdf) · [상세 PDF](portfolio-detail.pdf) · [GitHub 프로필](https://github.com/pogery-foggy)
 
-[![김석희 포트폴리오. 데이터 흐름과 상태를 추적해 시스템의 근본 문제를 해결하는 SW 개발자. System SW, Embedded, Middleware.](slides/cover.png)](slides/cover.png?raw=true)
+[![김석희 포트폴리오. 데이터 흐름과 상태를 추적해 시스템의 근본 문제를 해결하는 SW 개발자. System SW, Embedded, Middleware.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/cover.png)](slides/cover.png)
 
 ## 소개
 
-[![광운대학교 소프트웨어학부, SSAFY 임베디드 트랙. 삼성 SW 역량테스트 B형, ACPC 2025 본선. 삼성전자 기업연계 프로젝트, 알고리즘·CS 스터디 운영 및 고교 알고리즘 멘토링.](slides/about.png)](slides/about.png?raw=true)
+[![광운대학교 소프트웨어학부, SSAFY 임베디드 트랙. 삼성 SW 역량테스트 B형, ACPC 2025 본선. 삼성전자 기업연계 프로젝트, 알고리즘·CS 스터디 운영 및 고교 알고리즘 멘토링.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/about.png)](slides/about.png)
 
 [solved.ac Ruby V](https://solved.ac/u/s2k616) · [알고리즘 풀이](https://github.com/pogery-foggy/BOJ_study)
 
 ## 기술 역량
 
-[![실제 구현 기술. C/C++ 커널·알고리즘·OpenCV, Python 문서 파서·MQTT·Qt, Linux·GDB·Docker 디버깅, MQTT·WebSocket·Qt, Jetson·Raspberry Pi·Git.](slides/skills.png)](slides/skills.png?raw=true)
+[![실제 구현 기술. C/C++ 커널·알고리즘·OpenCV, Python 문서 파서·MQTT·Qt, Linux·GDB·Docker 디버깅, MQTT·WebSocket·Qt, Jetson·Raspberry Pi·Git.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/skills.png)](slides/skills.png)
 
 ## 프로젝트
 
-[![프로젝트 목록. vLog, VisionFleet, Pintos KAIST, OpenCV Document Scanner, 다태워.](slides/projects.png)](slides/projects.png?raw=true)
+[![프로젝트 목록. vLog, VisionFleet, Pintos KAIST, OpenCV Document Scanner, 다태워.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/projects.png)](slides/projects.png)
 
 [vLog](#vlog--sw-통합-검증-플랫폼) · [VisionFleet](#visionfleet--agv-장애물-공유-미들웨어) · [Pintos](#pintos-kaist--교육용-운영체제) · [OpenCV Scanner](#opencv-document-scanner--영상-문서-스캐너) · [다태워](#다태워--무인-자율주행-택시)
 
 ### vLog · SW 통합 검증 플랫폼
 
-[![삼성전자 기업연계 vLog 개요. 상품기획서 PPT 파서를 단독 설계·구현하고, 객체와 서식을 읽어 AST로 구조화. 팀 결과물 화면은 가상 데이터.](slides/vlog-overview.png)](slides/vlog-overview.png?raw=true)
+[![삼성전자 기업연계 vLog 개요. 상품기획서 PPT 파서를 단독 설계·구현하고, 객체와 서식을 읽어 AST로 구조화. 팀 결과물 화면은 가상 데이터.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/vlog-overview.png)](slides/vlog-overview.png)
 
-[![vLog 문제 해결. 제목과 표의 관계를 AST에 보존하고 취소선과 덮개 도형을 판별. 실패 사례 기반 더미 검증셋 F1 Error Rate 19.2%에서 2.7%로 감소. 검증 기준 215개, 백테스트 2,108회.](slides/vlog-problem-solving.png)](slides/vlog-problem-solving.png?raw=true)
+[![vLog 문제 해결. 제목과 표의 관계를 AST에 보존하고 취소선과 덮개 도형을 판별. 실패 사례 기반 더미 검증셋 F1 Error Rate 19.2%에서 2.7%로 감소. 검증 기준 215개, 백테스트 2,108회.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/vlog-problem-solving.png)](slides/vlog-problem-solving.png)
 
 <details>
 <summary>구현 및 검증 상세</summary>
@@ -43,9 +43,9 @@
 
 ### VisionFleet · AGV 장애물 공유 미들웨어
 
-[![VisionFleet 개요. 여러 AGV가 장애물을 공유하고 경로를 재계산하는 관제 시스템. MQTT, 동적 재경로, PySide6 관제 GUI 담당. 팀 장비와 주행 환경 사진.](slides/visionfleet-overview.png)](slides/visionfleet-overview.png?raw=true)
+[![VisionFleet 개요. 여러 AGV가 장애물을 공유하고 경로를 재계산하는 관제 시스템. MQTT, 동적 재경로, PySide6 관제 GUI 담당. 팀 장비와 주행 환경 사진.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/visionfleet-overview.png)](slides/visionfleet-overview.png)
 
-[![VisionFleet 문제 해결. status, sensing, event, route_ack로 토픽 분리. 장애물 감지, 간선 차단, 재계산한 경로 전달, 응답 확인, 간선 복구 순서.](slides/visionfleet-problem-solving.png)](slides/visionfleet-problem-solving.png?raw=true)
+[![VisionFleet 문제 해결. status, sensing, event, route_ack로 토픽 분리. 장애물 감지, 간선 차단, 재계산한 경로 전달, 응답 확인, 간선 복구 순서.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/visionfleet-problem-solving.png)](slides/visionfleet-problem-solving.png)
 
 <details>
 <summary>구현 및 검증 상세</summary>
@@ -63,9 +63,9 @@
 
 ### Pintos KAIST · 교육용 운영체제
 
-[![Pintos KAIST 개요. 교육용 운영체제에서 Alarm Clock, 우선순위 스케줄링, 인자 전달, 시스템 콜, 사용자 메모리 검증 구현.](slides/pintos-overview.png)](slides/pintos-overview.png?raw=true)
+[![Pintos KAIST 개요. 교육용 운영체제에서 Alarm Clock, 우선순위 스케줄링, 인자 전달, 시스템 콜, 사용자 메모리 검증 구현.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/pintos-overview.png)](slides/pintos-overview.png)
 
-[![Pintos 문제 해결. 호스트 툴체인의 ELF 세그먼트 배치 차이가 페이지 중복 매핑을 일으킴. Docker에서 호환 툴체인으로 정상 로딩.](slides/pintos-problem-solving.png)](slides/pintos-problem-solving.png?raw=true)
+[![Pintos 문제 해결. 호스트 툴체인의 ELF 세그먼트 배치 차이가 페이지 중복 매핑을 일으킴. Docker에서 호환 툴체인으로 정상 로딩.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/pintos-problem-solving.png)](slides/pintos-problem-solving.png)
 
 [Pintos 회고](https://pogery.tistory.com/7) · [KAIST 과제 명세](https://casys-kaist.github.io/pintos-kaist/)
 
@@ -85,9 +85,9 @@ Alarm Clock, Priority Scheduling과 Donation, Argument Passing, 시스템 콜 �
 
 ### OpenCV Document Scanner · 영상 문서 스캐너
 
-[![OpenCV 스캐너 개요. 촬영 영상에서 문서 영역을 검출하고 원근을 보정. 원본, 격자 분석 및 보정 결과 이미지.](slides/opencv-overview.png)](slides/opencv-overview.png?raw=true)
+[![OpenCV 스캐너 개요. 촬영 영상에서 문서 영역을 검출하고 원근을 보정. 원본, 격자 분석 및 보정 결과 이미지.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/opencv-overview.png)](slides/opencv-overview.png)
 
-[![OpenCV 문제 해결. Optical Flow로 안정 구간을 선별하고 중앙 프레임 선택. 대표 프레임 선택 O(N)에서 O(1), 동일 영상 처리 시간 약 60% 감소.](slides/opencv-problem-solving.png)](slides/opencv-problem-solving.png?raw=true)
+[![OpenCV 문제 해결. Optical Flow로 안정 구간을 선별하고 중앙 프레임 선택. 대표 프레임 선택 O(N)에서 O(1), 동일 영상 처리 시간 약 60% 감소.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/opencv-problem-solving.png)](slides/opencv-problem-solving.png)
 
 <details>
 <summary>구현 및 검증 상세</summary>
@@ -105,9 +105,9 @@ Alarm Clock, Priority Scheduling과 Donation, Argument Passing, 시스템 콜 �
 
 ### 다태워 · 무인 자율주행 택시
 
-[![다태워 개요. 문자 링크로 호출하는 무인택시 프로토타입. 팀장으로 통신 규약, 협업 절차, Jetson과 Raspberry Pi 환경 구성 담당. 주행 환경과 위치 인식 시연 사진.](slides/taxi-overview.png)](slides/taxi-overview.png?raw=true)
+[![다태워 개요. 문자 링크로 호출하는 무인택시 프로토타입. 팀장으로 통신 규약, 협업 절차, Jetson과 Raspberry Pi 환경 구성 담당. 주행 환경과 위치 인식 시연 사진.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/taxi-overview.png)](slides/taxi-overview.png)
 
-[![다태워 문제 해결. 위치 시스템, 차량, 관제의 메시지와 상태를 공통 규약으로 정의. 팀이 2주 내 3개 구성 요소를 통합하고 자동 테스트 234개를 회귀 검증에 사용.](slides/taxi-problem-solving.png)](slides/taxi-problem-solving.png?raw=true)
+[![다태워 문제 해결. 위치 시스템, 차량, 관제의 메시지와 상태를 공통 규약으로 정의. 팀이 2주 내 3개 구성 요소를 통합하고 자동 테스트 234개를 회귀 검증에 사용.](https://raw.githubusercontent.com/pogery-foggy/pogery-foggy/main/portfolio/slides/taxi-problem-solving.png)](slides/taxi-problem-solving.png)
 
 <details>
 <summary>구현 및 검증 상세</summary>
