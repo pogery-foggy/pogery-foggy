@@ -27,7 +27,7 @@
 
 <img src="../assets/vlog-dashboard.jpg" width="680" alt="vLog 검증 일정과 시험 진행 현황 대시보드">
 
-*팀 검증 대시보드 · 가상 데이터 · 이인성 자료*
+*팀 검증 대시보드 · 가상 데이터*
 
 ## Pintos KAIST · 교육용 운영체제
 
@@ -70,7 +70,7 @@ Alarm Clock, Priority Scheduling과 Donation, Argument Passing, 시스템 콜 �
 
 <img src="../assets/visionfleet.jpg" width="575" alt="VisionFleet의 소형 AGV 두 대와 색상 노드가 놓인 주행 트랙">
 
-*팀 시연 장비 및 주행 환경 · 김경연 자료*
+*팀 시연 장비 및 주행 환경*
 
 ## 다태워 · 무인 자율주행 택시
 
@@ -85,13 +85,24 @@ Alarm Clock, Priority Scheduling과 Donation, Argument Passing, 시스템 콜 �
 
 <img src="../assets/taxi-track.jpg" width="245" alt="차량 시연용 축소 교차로"> <img src="../assets/taxi-vision.jpg" width="435" alt="외부 카메라를 활용한 차량 위치 인식 시연 화면">
 
-*팀 주행 환경 및 위치 인식 시연 · 김현석 자료*
+*팀 주행 환경 및 위치 인식 시연*
 
 ## 학력과 활동
 
 - **광운대학교 소프트웨어학부 학사** · 2020.03–2026.02
 - **삼성청년SW·AI아카데미 15기 임베디드 트랙** · 2026.01–현재 · 1학기 925시간 이수
 - **알고리즘·CS 스터디 운영** · 복잡도 분석, 코드 리뷰, OS·네트워크·컴퓨터 구조 질의
-- **용문고 SW Maestro 알고리즘 멘토링** · Python·C++ 자료구조 및 알고리즘 강의
+- **용문고 SW Maestro 알고리즘 멘토링** · 2020–2024년 2·5·7기 참여 · Python·C++ 자료구조 및 알고리즘 강의
+- **소원봉사단 코딩 교육 봉사** · 2023.09–2024.12 · 청소년센터와 원자력병원에서 아동·청소년 대상 블록코딩 지도
+
+### 천운 · 국궁 동아리
+
+**활동 기간 2023.03–2026.02**
+
+- 교육부장으로 신입 회원에게 국궁 기본기를 지도했습니다.
+- **2023년 제2회 전국 대학생 궁도 근사 대회 단체 2위** · 천운 팀을 이끌고 출전했습니다.
+- **전통 활쏘기 대회 개인 1위**
+
+<img src="../assets/cheonun-team.jpg" width="200" alt="전국 대학생 궁도 근사 대회 단체 2위 기념 사진"> <img src="../assets/cheonun-award.jpg" width="150" alt="전통 활쏘기 대회 개인 1위 수상 사진"> <img src="../assets/cheonun-archery.jpg" width="266" alt="국궁장에서 과녁을 향해 활을 쏘는 모습">
 
 [이메일](mailto:s2k616@naver.com) · [GitHub](https://github.com/pogery-foggy) · [기술 블로그](https://pogery.tistory.com/)
